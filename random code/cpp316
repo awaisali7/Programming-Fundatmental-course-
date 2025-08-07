@@ -1,0 +1,43 @@
+//#include <iostream>
+//using namespace std;
+//
+//int main()
+//{
+//	int a[3][4];
+//	int m = 3, n = 4;
+//	for (int i = 0; i < m; i++)
+//	{
+//		for (int j = 0; j < n; j++)
+//		{
+//			cout << "enter element of  " << "[" << i << "][" << j << "]";
+//			cin >> a[i][j];
+//		}
+//
+//	}
+//	for (int i = 0; i < m; i++)
+//	{
+//		for (int j = 0; j < n; j++)
+//		{
+//			cout << a[i][j] << " ";
+//		}
+//		cout << "\n";
+//	}
+//	int count = 0;
+//	int row = 0, col = 0;
+//	while (count < (m + (n)))
+//	{
+//		for (row = 0; row < m; row++)
+//		{
+//			for (col = 0; col < n; col++)
+//			{
+//				if (row + col == count)
+//				{
+//					cout << a[row][col] << " ";
+//				}
+//			}
+//		}
+//		cout << endl;
+//		count++;
+//	}
+//
+//}

@@ -1,0 +1,58 @@
+//// power calculator
+//
+//#include <iostream>
+//using namespace std;
+//
+//int main()
+//{
+//	float x = 0;
+//	int y = 0;
+//	bool flag = 0;
+//	float result = 1;
+//	bool flag2 = 0;
+//
+//	cout << "Enter value of x : ";
+//	cin >> x;
+//
+//	cout << "Enter value of y : ";
+//	cin >> y;
+//
+//	if (x < 0)
+//	{
+//		x = -1.00 * x;
+//		flag = 1;
+//	}
+//
+//	if (y < 0)
+//	{
+//		y = -1 * y;
+//		flag2 = 1;
+//	}
+//
+//	for (int i = 1; i <= y; i++)
+//	{
+//		result = result * x;
+//		x = -1.00 * x;
+//	}
+//
+//	if (flag == 1)
+//	{
+//		result = -1.0 * result;
+//	}
+//
+//	if (flag2 == 1)
+//	{
+//		y = -1 * y;
+//	}
+//
+//	if (y < 0)
+//	{
+//		cout << "Power of " << x << " to " << y << " is " << 1.0 / result << endl;
+//	}
+//	else
+//	{
+//		cout << "Power of " << x << " to " << y << " is " << result << endl;
+//	}
+//
+//	return 0;
+//}

@@ -1,0 +1,120 @@
+////ICE Cream
+//
+//#include <iostream>
+//using namespace std;
+//
+//char Flavor[10];
+//int priceofChocolate = 110;
+//int priceofStrawBerry = 130;
+//int priceofVanilla = 90;
+//int NumOfScoops = 0;
+//int Price = 0;
+//
+//int CheckFlavor()
+//{
+//	char Str[] = "Strawberry";
+//	char Van[] = "Vanilla";
+//	char Choc[] = "Chocolate";
+//	bool flag = 1;
+//
+//	for (int i = 0; Str[i] != '\0' && flag; i++)
+//	{
+//		if (Flavor[i] == Str[i])
+//		{
+//			flag = 1;
+//		}
+//		else
+//		{
+//			flag = 0;
+//		}
+//	}
+//	if (flag == 1)
+//	{
+//		return 1;
+//	}
+//
+//	flag = 1;
+//	for (int i = 0; Van[i] != '\0' && flag; i++)
+//	{
+//		if (Flavor[i] == Van[i])
+//		{
+//			flag = 1;
+//		}
+//		else
+//		{
+//			flag = 0;
+//		}
+//	}
+//	if (flag == 1)
+//	{
+//		return 2;
+//	}
+//
+//	flag = 1;
+//	for (int i = 0; Choc[i] != '\0' && flag; i++)
+//	{
+//		if (Flavor[i] == Choc[i])
+//		{
+//			flag = 1;
+//		}
+//		else
+//		{
+//			flag = 0;
+//		}
+//	}
+//	if (flag == 1)
+//	{
+//		return 3;
+//	}
+//}
+//int GiveFlavor()
+//{
+//	if (CheckFlavor() == 1)
+//	{
+//		return priceofStrawBerry;
+//	}
+//	else if (CheckFlavor() == 2)
+//	{
+//		return priceofVanilla;
+//	}
+//	else if (CheckFlavor() == 3)
+//	{
+//		return priceofChocolate;
+//	}
+//
+//	return -1;
+//}
+//
+//void GetData()
+//{
+//	cout << "Enter your desired flavor : ";
+//	cin >> Flavor;
+//
+//	cout << "Enter number of Scoops you'd like : ";
+//	cin >> NumOfScoops;
+//
+//}
+//void CalculatePrice()
+//{
+//	Price = GiveFlavor();
+//
+//	if (Price == -1)
+//	{
+//		return;
+//	}
+//	if (Price != -1)
+//	{
+//		Price *= NumOfScoops;
+//
+//		Price = (Price * 0.17) + Price;
+//	}
+//}
+//int main()
+//{
+//	GetData();
+//	CalculatePrice();
+//
+//	cout << "Price of " << Flavor << " is Rs. " << Price << endl;
+//
+//	return 0;
+//}

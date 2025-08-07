@@ -1,0 +1,45 @@
+Problem 4 solution:
+Display "what is the room's width?"
+input width
+Display" what is the room's length?"
+input length
+area=length*width
+display area
+
+// the reason the program was showing errors was beacause before it was displaying area first
+and after that it was displaying length and width due to which compiler was displaaying wrong area.
+
+
+Problem 3 solution:
+Display the number of working hours 
+input working hours
+Display the number of wage per hour
+input wage/hour
+working hours*wage/hour
+print salary
+
+
+
+problem 2 solution:
+Display Number1
+input Number1
+Display Number2
+input Number2
+Mul=Number1*Number2
+print Mul
+
+Problem 1 solution:
+a) Display enter two numbers
+
+b)p=x+y+z
+
+c)display s
+input s
+display r
+input r
+display t
+input t
+
+d)sum=x+y+z
+print sum
+ 

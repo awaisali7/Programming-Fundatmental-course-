@@ -1,0 +1,25 @@
+////Factorial
+//
+//#include <iostream>
+//using namespace std;
+//
+//int main()
+//{
+//	long num = 0;
+//	long result = 1;
+//
+//	do {
+//		cout << "Enter a number you want factorial of : ";
+//		cin >> num;
+//	} while (num < 0);
+//
+//	int temp = num;
+//
+//	while (num > 0)
+//	{
+//		result *= num;
+//		num -= 1;
+//	}
+//
+//	cout << "\nFactorial of " << temp << " is " << result << endl;
+//}
